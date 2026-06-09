@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This post details a real-world benchmarking study of the GPT-OSS-120B large language model deployed  - AI Knowledge Base</title>
+    <meta name="description" content="This post details a real-world benchmarking study of the GPT-OSS-120B large language model deployed in production using KServe, vLLM, and a single NVIDIA H100 GPU. The key finding is that traditional LLM benchmarks (e.g., tokens/sec) often miss critical production failure points, such as queue saturation and latency spikes, which occur at specific concurrency thresholds (stable up to ~400–500 requests/pod, early degradation at ~800–1200, and full saturation beyond ~1200–1500). The study highlights that many benchmark failures stem from load-generator instability rather than model limitations, emphasizing the importance of production-style load testing for understanding true system limits and safe operating zones in LLM deployment.">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="../index.html" class="logo">AI Knowledge Base</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="https://github.com/anurag-mishra899" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<div class="breadcrumb">
+    <a href="../">Home</a>
+    <span>›</span>
+    <a href="../llm-theory-computation.html">LLM Theory &amp; Computation</a>
+    <span>›</span>
+    <span>This post details a real-world benchmarking study of the GPT-OSS-120B large language model deployed </span>
+</div>
+
+<article>
+    <div class="article-header">
+        <h1>This post details a real-world benchmarking study of the GPT-OSS-120B large language model deployed </h1>
+        <div class="meta">
+            <span class="article-type">LinkedIn</span>
+            <span>📅 2026-03-01</span>
+            <span>👤 Shared by Anurag Mishra</span>
+            <span>🏷️ LLM Theory &amp; Computation</span>
+        </div>
+    </div>
+
+
+    <div class="source-card">
+        <strong>📎 Original Source:</strong><br>
+        <a href="https://www.linkedin.com/posts/maliheasemani_github-raha-mlgpt-oss-120b-production-benchmark-activity-7431318425773301760-YoiO?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs" target="_blank" rel="noopener noreferrer" class="source-url">https://www.linkedin.com/posts/maliheasemani_github-raha-mlgpt-oss-120b-production-benchmark-activity-7431318425773301760-YoiO?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</a>
+    </div>
+
+    <div class="article-content">
+        <h2>Summary</h2>
+        <p>This post details a real-world benchmarking study of the GPT-OSS-120B large language model deployed in production using KServe, vLLM, and a single NVIDIA H100 GPU. The key finding is that traditional LLM benchmarks (e.g., tokens/sec) often miss critical production failure points, such as queue saturation and latency spikes, which occur at specific concurrency thresholds (stable up to ~400–500 requests/pod, early degradation at ~800–1200, and full saturation beyond ~1200–1500). The study highlights that many benchmark failures stem from load-generator instability rather than model limitations, emphasizing the importance of production-style load testing for understanding true system limits and safe operating zones in LLM deployment.</p>
+
+        <h2>Key Topics</h2>
+        <div class="article-tags">
+            <span class="tag">GPT-OSS-120B</span>
+            <span class="tag">KServe</span>
+            <span class="tag">vLLM</span>
+            <span class="tag">NVIDIA H100 GPU</span>
+            <span class="tag">Production Load Testing</span>
+        </div>
+
+        <h2>Details</h2>
+        <h1>This post details a real-world benchmarking study of the GPT-OSS-120B large lang</h1>
+<h2>Source Information</h2>
+<ul>
+<li><strong>URL</strong>: https://www.linkedin.com/posts/maliheasemani_github-raha-mlgpt-oss-120b-production-benchmark-activity-7431318425773301760-YoiO?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</li>
+<li><strong>URL Hash</strong>: <code>1be729a2c8e6c117</code></li>
+<li><strong>Date Shared</strong>: 2026-03-01 at 09:22:33</li>
+<li><strong>Content Type</strong>: LinkedIn</li>
+<li><strong>Domain</strong>: www.linkedin.com</li>
+<li><strong>Shared By</strong>: Anurag Mishra</li>
+</ul>
+<h2>Summary</h2>
+<p>This post details a real-world benchmarking study of the GPT-OSS-120B large language model deployed in production using KServe, vLLM, and a single NVIDIA H100 GPU. The key finding is that traditional LLM benchmarks (e.g., tokens/sec) often miss critical production failure points, such as queue saturation and latency spikes, which occur at specific concurrency thresholds (stable up to ~400–500 requests/pod, early degradation at ~800–1200, and full saturation beyond ~1200–1500). The study highlights that many benchmark failures stem from load-generator instability rather than model limitations, emphasizing the importance of production-style load testing for understanding true system limits and safe operating zones in LLM deployment.</p>
+<h2>Key Topics</h2>
+<p>GPT-OSS-120B, KServe, vLLM, NVIDIA H100 GPU, Production Load Testing</p>
+<h2>Category</h2>
+<p>LLM Theory &amp; Computation</p>
+<h2>Metadata</h2>
+<ul>
+<li><strong>Status</strong>: Success</li>
+<li><strong>Processing Date</strong>: 2026-06-09 17:27:46</li>
+<li><strong>Processed Successfully</strong>: Yes</li>
+</ul>
+<h2>Original Message Context</h2>
+<blockquote>
+<p>https://www.linkedin.com/posts/maliheasemani_github-raha-mlgpt-oss-120b-production-benchmark-activity-7431318425773301760-YoiO?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8</p>
+</blockquote>
+<hr />
+<p><em>Auto-generated by Knowledge Bank - Do not edit manually</em></p>
+
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Knowledge Base. Built with Python & Azure OpenAI.</p>
+        <p>Personal knowledge base for GenAI, LLMs, AI Agents, and ML Infrastructure</p>
+    </footer>
+
+</body>
+</html>

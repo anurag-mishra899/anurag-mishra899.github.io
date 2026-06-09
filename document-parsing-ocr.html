@@ -29,10 +29,10 @@
 
 <div class="hero" style="padding: 2rem 0;">
     <h1>Document Parsing &amp; OCR</h1>
-    <p>16 article(s) in this category</p>
+    <p>32 article(s) in this category</p>
     <div class="stats">
         <div class="stat">
-            <div class="stat-number">16</div>
+            <div class="stat-number">32</div>
             <div class="stat-label">Articles</div>
         </div>
     </div>
@@ -43,6 +43,48 @@
 </div>
 
 <div class="articles-grid">
+    <a href="./articles/2026-05-26-554-the-make-pages-interactive-project-is-a-claude-code-skill.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">GitHub</span>
+            <span>2026-05-26</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>The &#34;make-pages-interactive&#34; project is a Claude Code skill that transforms any folder of static HTM</h3>
+        <p class="summary">The &#34;make-pages-interactive&#34; project is a Claude Code skill that transforms any folder of static HTML pages into interactive documents by enabling live commenting directly on the page. It works by injecting a JavaScript client (feedback.js) and associated CSS into each HTML file, allowing users to highlight text, leave comments, and trigger a local Python HTTP server (server.py) that collects feedback and coordinates with Claude to edit the HTML in response. Originally designed for research artifacts, this tool can be applied to any static HTML content, providing a practical workflow for collaborative review, feedback, and iterative editing without requiring a complex backend or external services.</p>
+        <div class="article-tags">
+            <span class="tag">Claude Code skill</span>
+            <span class="tag">feedback.js</span>
+            <span class="tag">server.py</span>
+            <span class="tag">live commenting</span>
+            <span class="tag">static HTML pages</span>
+        </div>
+    </a>
+    <a href="./articles/2026-05-21-000000-196-failed-to-generate-summary-error-code-401-error-co.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">Twitter/X</span>
+            <span>2026-05-21 00:00:00</span>
+            <span>Shared by Sarvesh Tiwari EY</span>
+        </div>
+        <h3>Failed to generate summary: Error code: 401 - {&#39;error&#39;: {&#39;code&#39;: &#39;401&#39;, &#39;message&#39;: &#39;Access denied du</h3>
+        <p class="summary">Failed to generate summary: Error code: 401 - {&#39;error&#39;: {&#39;code&#39;: &#39;401&#39;, &#39;message&#39;: &#39;Access denied due to invalid subscription ke</p>
+        <div class="article-tags">
+            <span class="tag">AI</span>
+            <span class="tag">Technology</span>
+        </div>
+    </a>
+    <a href="./articles/2026-04-21-000000-231-failed-to-generate-summary-error-code-401-error-co.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">Twitter/X</span>
+            <span>2026-04-21 00:00:00</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>Failed to generate summary: Error code: 401 - {&#39;error&#39;: {&#39;code&#39;: &#39;401&#39;, &#39;message&#39;: &#39;Access denied du</h3>
+        <p class="summary">Failed to generate summary: Error code: 401 - {&#39;error&#39;: {&#39;code&#39;: &#39;401&#39;, &#39;message&#39;: &#39;Access denied due to invalid subscription ke</p>
+        <div class="article-tags">
+            <span class="tag">AI</span>
+            <span class="tag">Technology</span>
+        </div>
+    </a>
     <a href="./articles/2026-04-18-146-alvaro-videla-describes-building-a-custom-llm-inference-engine-that-runs-qwen-2.html" class="article-card">
         <div class="article-meta">
             <span class="article-type">LinkedIn Article/Post</span>
@@ -64,6 +106,38 @@
             <span class="tag">quantization</span>
             <span class="tag">Apple Silicon</span>
             <span class="tag">model optimization</span>
+        </div>
+    </a>
+    <a href="./articles/2026-04-18-451-alvaro-videla-describes-building-an-llm-inference-engine-tha.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">LinkedIn</span>
+            <span>2026-04-18</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely </h3>
+        <p class="summary">Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely on Apple’s Neural Engine (ANE), achieving 171 tokens/second with the GPU idle. The key technical insight is that ANE’s convolution accelerators can perform transformer matrix–vector multiplications by reshaping hidden states into 1×1 “images” and replacing Linear layers with 1×1 Conv2d layers, yielding mathematically equivalent operations. Performance optimizations—such as eliminating per-token memory allocations, fusing KV scatter operations, pre-allocating buffers, and using CoreML’s MLState API to keep the KV cache on-device—resulted in a 19× speedup, demonstrating that efficient LLM inference is feasible on consumer Apple hardware using Python, coremltools, and Swift.</p>
+        <div class="article-tags">
+            <span class="tag">Apple Neural Engine</span>
+            <span class="tag">Qwen 2.5-0.5B</span>
+            <span class="tag">Conv2d Linear Layer Replacement</span>
+            <span class="tag">CoreML MLState API</span>
+            <span class="tag">Int8 Quantization</span>
+        </div>
+    </a>
+    <a href="./articles/2026-04-16-436-this-tutorial-introduces-triton-a-python-based-language-for.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">Twitter/X</span>
+            <span>2026-04-16</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>This tutorial introduces Triton, a Python-based language for efficient GPU programming, focusing on </h3>
+        <p class="summary">This tutorial introduces Triton, a Python-based language for efficient GPU programming, focusing on accelerating AI model training. It covers core concepts such as the triton.jit decorator for just-in-time kernel compilation, understanding memory layout and strides for 1D and 2D tensors, and using program IDs for parallel execution. The practical outcome is enabling developers to write custom GPU kernels that can significantly speed up AI workloads compared to standard approaches.</p>
+        <div class="article-tags">
+            <span class="tag">Triton</span>
+            <span class="tag">GPU Programming</span>
+            <span class="tag">triton.jit</span>
+            <span class="tag">Memory Layout</span>
+            <span class="tag">Parallel Execution</span>
         </div>
     </a>
     <a href="./articles/2026-04-13-128-this-repository-provides-an-automated-workflow-system-for-claude-code-enabling.html" class="article-card">
@@ -111,6 +185,22 @@
             <span class="tag">WebSocket</span>
             <span class="tag">cron scheduling</span>
             <span class="tag">tool use</span>
+        </div>
+    </a>
+    <a href="./articles/2026-04-13-404-the-video-torchcompile-from-scratch-tutorial-explains-t.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">YouTube</span>
+            <span>2026-04-13</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>The video &#34;torch.compile From Scratch - Tutorial&#34; explains the internal workings of PyTorch&#39;s torch.</h3>
+        <p class="summary">The video &#34;torch.compile From Scratch - Tutorial&#34; explains the internal workings of PyTorch&#39;s torch.compile feature, which enables ahead-of-time (AOT) compilation of PyTorch models for improved performance. It covers key concepts such as graph tracing, intermediate representation (IR) generation, and backend integration, demonstrating how torch.compile transforms eager-mode Python code into optimized, lower-level code that can be executed more efficiently. The tutorial provides practical guidance on customizing and extending the compilation pipeline, making it useful for developers seeking to optimize model execution or integrate custom backends.</p>
+        <div class="article-tags">
+            <span class="tag">torch.compile</span>
+            <span class="tag">Ahead-of-Time (AOT) Compilation</span>
+            <span class="tag">Graph Tracing</span>
+            <span class="tag">Intermediate Representation (IR)</span>
+            <span class="tag">Backend Integration</span>
         </div>
     </a>
     <a href="./articles/2026-04-10-120-the-article-explains-the-architecture-of-claude-code-anthropics-ai-powered-age.html" class="article-card">
@@ -161,6 +251,22 @@
             <span class="tag">workflow integration</span>
         </div>
     </a>
+    <a href="./articles/2026-04-02-361-this-guide-details-how-to-integrate-claude-code-cli-applicat.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">Blog</span>
+            <span>2026-04-02</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>This guide details how to integrate Claude Code CLI applications with LangSmith for automated tracin</h3>
+        <p class="summary">This guide details how to integrate Claude Code CLI applications with LangSmith for automated tracing of conversations, including user messages, tool calls, compaction, subagent runs, and assistant responses (excluding system prompts). The integration is achieved via a LangSmith tracing plugin, which is configured through project or shell environment variables, allowing for optional metadata tagging and compatibility with CI/CD workflows such as GitHub Actions. This setup enables developers to systematically capture and analyze Claude Code interactions within LangSmith, supporting debugging, monitoring, and traceability in development and production environments.</p>
+        <div class="article-tags">
+            <span class="tag">Claude Code CLI</span>
+            <span class="tag">LangSmith</span>
+            <span class="tag">LangSmith tracing plugin</span>
+            <span class="tag">CI/CD workflows</span>
+            <span class="tag">Automated conversation tracing</span>
+        </div>
+    </a>
     <a href="./articles/2026-03-30-088-whatsoup-is-a-deprecated-python-based-web-scraper-that-exports-your-entire-wha.html" class="article-card">
         <div class="article-meta">
             <span class="article-type">GitHub Repository</span>
@@ -196,6 +302,22 @@
             <span class="tag">bash commands</span>
             <span class="tag">file operations</span>
             <span class="tag">automation</span>
+        </div>
+    </a>
+    <a href="./articles/2026-03-30-345-nanoagent-is-a-minimal-python-implementation-100-lines-of.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">GitHub</span>
+            <span>2026-03-30</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>nanoAgent is a minimal Python implementation (~100 lines) of an AI agent that leverages OpenAI’s fun</h3>
+        <p class="summary">nanoAgent is a minimal Python implementation (~100 lines) of an AI agent that leverages OpenAI’s function calling to interact with local systems. The agent receives natural language tasks, decides which tool to use (bash command execution, file reading, or file writing), executes the action, and iterates until the task is complete, handling errors such as malformed tool calls gracefully. This design demonstrates a clear, practical template for building simple, extensible agentic systems that automate shell and file operations via LLMs.</p>
+        <div class="article-tags">
+            <span class="tag">OpenAI Function Calling</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Bash Command Execution</span>
+            <span class="tag">File Operations Automation</span>
+            <span class="tag">GPT-4o</span>
         </div>
     </a>
     <a href="./articles/2026-03-22-074-the-article-introduces-adk-20-alpha-a-new-version-of-the-agent-development-kit.html" class="article-card">
@@ -279,6 +401,22 @@
             <span class="tag">knowledge representation</span>
         </div>
     </a>
+    <a href="./articles/2026-03-20-300-liteparse-is-an-open-source-standalone-document-parser-desi.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">GitHub</span>
+            <span>2026-03-20</span>
+            <span>Shared by Sarvesh Tiwari EY</span>
+        </div>
+        <h3>LiteParse is an open-source, standalone document parser designed for fast, local extraction of spati</h3>
+        <p class="summary">LiteParse is an open-source, standalone document parser designed for fast, local extraction of spatial text and bounding box information from PDFs and other document formats, without relying on cloud services or proprietary LLMs. It uses PDFium for text extraction and integrates Tesseract for built-in OCR, while also supporting external OCR servers via a standard API. The tool outputs structured JSON, plain text, and page screenshots, and is accessible from Rust, Python, Node.js/TypeScript, and browser environments via WASM, making it suitable for a variety of local document processing workflows.</p>
+        <div class="article-tags">
+            <span class="tag">LiteParse</span>
+            <span class="tag">PDFium</span>
+            <span class="tag">Tesseract</span>
+            <span class="tag">OCR</span>
+            <span class="tag">WASM</span>
+        </div>
+    </a>
     <a href="./articles/2026-03-17-058-agent-auth-provides-cryptographic-identity-and-delegation-for-ai-agents-enablin.html" class="article-card">
         <div class="article-meta">
             <span class="article-type">GitHub Repository</span>
@@ -299,6 +437,21 @@
             <span class="tag">Git integration</span>
             <span class="tag">DID (Decentralized Identifiers)</span>
             <span class="tag">cross-engine interoperability</span>
+        </div>
+    </a>
+    <a href="./articles/2026-03-17-288-a-newly-open-sourced-tool-efficiently-converts-pdf-documents.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">Twitter/X</span>
+            <span>2026-03-17</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>A newly open-sourced tool efficiently converts PDF documents to Markdown format at a rate of 100 pag</h3>
+        <p class="summary">A newly open-sourced tool efficiently converts PDF documents to Markdown format at a rate of 100 pages per second. The tool operates entirely on CPUs, eliminating the need for GPUs or specialized hardware. This enables fast, large-scale PDF-to-Markdown conversion on standard computing resources, making it practical for widespread use in document processing workflows.</p>
+        <div class="article-tags">
+            <span class="tag">PDF-to-Markdown Conversion</span>
+            <span class="tag">Open-Source Tool</span>
+            <span class="tag">CPU-Based Processing</span>
+            <span class="tag">Document Processing Workflows</span>
         </div>
     </a>
     <a href="./articles/2026-03-13-052-the-article-introduces-the-langgraph-course-which-teaches-how-to-use-langgraph.html" class="article-card">
@@ -325,6 +478,22 @@
             <span class="tag">LangSmith Deployment</span>
             <span class="tag">open-source</span>
             <span class="tag">streaming workflows</span>
+        </div>
+    </a>
+    <a href="./articles/2026-03-12-271-the-ml-exploremlx-examples-repository-provides-a-comprehens.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">GitHub</span>
+            <span>2026-03-12</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>The ml-explore/mlx-examples repository provides a comprehensive set of standalone machine learning e</h3>
+        <p class="summary">The ml-explore/mlx-examples repository provides a comprehensive set of standalone machine learning examples built on the MLX framework, optimized for Apple silicon. It covers a wide range of models and tasks, including transformer-based language models (e.g., LLaMA, Mistral, T5, BERT), image generation and classification (e.g., Stable Diffusion, ResNets, CVAE), video and audio processing (e.g., Wan2.1, Whisper, EnCodec, MusicGen), multimodal models (e.g., CLIP, LLaVA, Segment Anything), and graph-based learning (GCN, normalizing flows). These examples serve as practical templates for implementing, training, and fine-tuning state-of-the-art models efficiently on Apple hardware, facilitating rapid experimentation and development.</p>
+        <div class="article-tags">
+            <span class="tag">MLX framework</span>
+            <span class="tag">Apple silicon optimization</span>
+            <span class="tag">Transformer-based language models</span>
+            <span class="tag">Image generation and classification</span>
+            <span class="tag">Multimodal models</span>
         </div>
     </a>
     <a href="./articles/2026-03-03-032-this-repository-demonstrates-training-neural-networks-directly-on-apples-neural.html" class="article-card">
@@ -374,6 +543,54 @@
             <span class="tag">zymtrace</span>
         </div>
     </a>
+    <a href="./articles/2026-03-02-232-the-post-explains-the-pytorch-cuda-execution-pipeline-detai.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">LinkedIn</span>
+            <span>2026-03-02</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>The post explains the PyTorch CUDA execution pipeline, detailing what happens when .to(&#39;cuda&#39;) is ca</h3>
+        <p class="summary">The post explains the PyTorch CUDA execution pipeline, detailing what happens when .to(&#39;cuda&#39;) is called: Python code triggers a series of steps involving dispatch keys, tensor metadata management, and ultimately the execution of CUDA kernels on the GPU. A flamegraph visualization illustrates the full execution path from Python through CPython, CUDA kernel launch, SASS, to GPU memory operations, enabling tools like zymtrace to trace and diagnose performance bottlenecks. Key findings indicate that GPU kernel execution is rarely the main bottleneck; instead, CPU synchronization, unfused kernels, and NCCL optimization for distributed inference are common areas for significant performance improvements.</p>
+        <div class="article-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">CUDA</span>
+            <span class="tag">GPU Execution Pipeline</span>
+            <span class="tag">zymtrace</span>
+            <span class="tag">NCCL</span>
+        </div>
+    </a>
+    <a href="./articles/2026-03-01-213-gautam-ramachandra-developed-a-gpu-compiler-from-scratch-ca.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">LinkedIn</span>
+            <span>2026-03-01</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>Gautam Ramachandra developed a GPU compiler from scratch, called tiny-gpu-compiler, which compiles a</h3>
+        <p class="summary">Gautam Ramachandra developed a GPU compiler from scratch, called tiny-gpu-compiler, which compiles a C-like kernel language down to 16-bit binary instructions targeting an open-source Verilog-based GPU architecture. The project features a complete compilation pipeline (Source Code → MLIR IR → Register Allocation → 16-bit Binary → Cycle-Accurate Simulation) and an interactive web visualizer that allows users to observe real-time execution, including thread behavior, register updates, and memory changes. This tool provides practical insights into the hardware-software interface and compiler design, making the process of GPU kernel execution transparent and educational for those interested in low-level GPU architecture and compilation.</p>
+        <div class="article-tags">
+            <span class="tag">GPU Compiler</span>
+            <span class="tag">MLIR IR</span>
+            <span class="tag">Verilog-based GPU Architecture</span>
+            <span class="tag">Register Allocation</span>
+            <span class="tag">Interactive Web Visualizer</span>
+        </div>
+    </a>
+    <a href="./articles/2026-03-01-214-the-qwen3-vl-video-grounding-demo-leverages-the-qwen3-vl-4b.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">LinkedIn</span>
+            <span>2026-03-01</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>The Qwen3-VL-Video-Grounding demo leverages the Qwen3-VL-4B vision-language model to enable text-gui</h3>
+        <p class="summary">The Qwen3-VL-Video-Grounding demo leverages the Qwen3-VL-4B vision-language model to enable text-guided object tracking, point detection, and video question answering in uploaded or webcam-recorded videos. The system uses a two-pass object matching strategy—first by Intersection over Union (IoU) overlap and then by center-distance fallback—for robust cross-frame tracking, including handling occlusions and fast-moving objects. Practical applications include multi-object tracking and precise point localization for tasks such as sports analytics or surveillance, with the model and demo available for public use under an Apache-2.0 license.</p>
+        <div class="article-tags">
+            <span class="tag">Qwen3-VL-4B vision-language model</span>
+            <span class="tag">Text-guided Object Tracking</span>
+            <span class="tag">Video Question Answering</span>
+            <span class="tag">Intersection over Union (IoU) overlap</span>
+            <span class="tag">Center-distance tracking</span>
+        </div>
+    </a>
     <a href="./articles/2026-02-27-002-gautam-ramachandra-built-a-gpu-compiler-from-scratch-that-compiles-a-c-like-kern.html" class="article-card">
         <div class="article-meta">
             <span class="article-type">LinkedIn Article/Post</span>
@@ -393,6 +610,38 @@
             <span class="tag">web visualization</span>
             <span class="tag">hardware simulation</span>
             <span class="tag">kernel language</span>
+        </div>
+    </a>
+    <a href="./articles/2026-02-27-196-the-qwen3-vl-video-grounding-demo-leverages-the-qwen3-vl-4b.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">LinkedIn</span>
+            <span>2026-02-27</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>The Qwen3-VL-Video-Grounding demo leverages the Qwen3-VL-4B vision-language model to enable text-gui</h3>
+        <p class="summary">The Qwen3-VL-Video-Grounding demo leverages the Qwen3-VL-4B vision-language model to enable text-guided object tracking, point detection, and video question answering in videos. The system uses a two-pass object matching strategy—first matching detections across frames by Intersection over Union (IoU) overlap, then by center-distance for cases of occlusion or fast movement—along with bounding box to center-point conversion for robust point tracking. This approach allows users to specify objects of interest via text prompts and reliably track multiple objects or points across video frames, making it applicable for tasks like multi-object tracking in sports or surveillance footage.</p>
+        <div class="article-tags">
+            <span class="tag">Qwen3-VL-4B vision-language model</span>
+            <span class="tag">Text-guided object tracking</span>
+            <span class="tag">Video question answering</span>
+            <span class="tag">Bounding box detection</span>
+            <span class="tag">Cross-frame object matching</span>
+        </div>
+    </a>
+    <a href="./articles/2026-02-27-199-gautam-ramachandra-developed-a-gpu-compiler-from-scratch-ca.html" class="article-card">
+        <div class="article-meta">
+            <span class="article-type">LinkedIn</span>
+            <span>2026-02-27</span>
+            <span>Shared by Anurag Mishra</span>
+        </div>
+        <h3>Gautam Ramachandra developed a GPU compiler from scratch, called tiny-gpu-compiler, that compiles a </h3>
+        <p class="summary">Gautam Ramachandra developed a GPU compiler from scratch, called tiny-gpu-compiler, that compiles a C-like kernel language down to 16-bit binary instructions for a real, open-source Verilog GPU architecture. The project features a full compilation pipeline (Source Code → MLIR IR → Register Allocation → 16-bit Binary → Cycle-Accurate Simulation) and an interactive web-based visualizer that allows users to observe thread execution, register updates, and memory changes in real time. This tool provides practical insight into the hardware-software interface by making each compilation and execution step transparent, supporting educational use and deeper understanding of GPU architecture and compiler design.</p>
+        <div class="article-tags">
+            <span class="tag">GPU Compiler</span>
+            <span class="tag">MLIR IR</span>
+            <span class="tag">Verilog GPU Architecture</span>
+            <span class="tag">Register Allocation</span>
+            <span class="tag">Web-Based Visualizer</span>
         </div>
     </a>
 </div>

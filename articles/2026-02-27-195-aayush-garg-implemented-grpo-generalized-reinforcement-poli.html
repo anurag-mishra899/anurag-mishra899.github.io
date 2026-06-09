@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aayush Garg implemented GRPO (Generalized Reinforcement Policy Optimization) training from scratch,  - AI Knowledge Base</title>
+    <meta name="description" content="Aayush Garg implemented GRPO (Generalized Reinforcement Policy Optimization) training from scratch, focusing on training the Qwen2.5-Math-1.5B model using verifiable math rewards and achieving a significant accuracy improvement (~75% reward accuracy versus ~3% for the base model) with pure RL, without supervised fine-tuning. Extensive ablation studies were conducted—over 20 experiments—exploring learning rates, baselines, normalization types, and training paradigms (on-policy vs. off-policy), providing valuable intuition about GRPO&#39;s design choices and metric interpretation. Practical optimizations enabled efficient training and evaluation on a single RTX 4090 GPU, and scalable parallel experimentation on Modal, with all code, configs, checkpoints, and logs made publicly available for reproducibility.">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="../index.html" class="logo">AI Knowledge Base</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="https://github.com/anurag-mishra899" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<div class="breadcrumb">
+    <a href="../">Home</a>
+    <span>›</span>
+    <a href="../series-introductions-overviews.html">Series Introductions &amp; Overviews</a>
+    <span>›</span>
+    <span>Aayush Garg implemented GRPO (Generalized Reinforcement Policy Optimization) training from scratch, </span>
+</div>
+
+<article>
+    <div class="article-header">
+        <h1>Aayush Garg implemented GRPO (Generalized Reinforcement Policy Optimization) training from scratch, </h1>
+        <div class="meta">
+            <span class="article-type">LinkedIn</span>
+            <span>📅 2026-02-27</span>
+            <span>👤 Shared by Anurag Mishra</span>
+            <span>🏷️ Series Introductions &amp; Overviews</span>
+        </div>
+    </div>
+
+
+    <div class="source-card">
+        <strong>📎 Original Source:</strong><br>
+        <a href="https://www.linkedin.com/posts/aayush-garg-8b26a734_grpo-building-intuition-through-ablation-activity-7432696251177156609-VRz-?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs" target="_blank" rel="noopener noreferrer" class="source-url">https://www.linkedin.com/posts/aayush-garg-8b26a734_grpo-building-intuition-through-ablation-activity-7432696251177156609-VRz-?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</a>
+    </div>
+
+    <div class="article-content">
+        <h2>Summary</h2>
+        <p>Aayush Garg implemented GRPO (Generalized Reinforcement Policy Optimization) training from scratch, focusing on training the Qwen2.5-Math-1.5B model using verifiable math rewards and achieving a significant accuracy improvement (~75% reward accuracy versus ~3% for the base model) with pure RL, without supervised fine-tuning. Extensive ablation studies were conducted—over 20 experiments—exploring learning rates, baselines, normalization types, and training paradigms (on-policy vs. off-policy), providing valuable intuition about GRPO's design choices and metric interpretation. Practical optimizations enabled efficient training and evaluation on a single RTX 4090 GPU, and scalable parallel experimentation on Modal, with all code, configs, checkpoints, and logs made publicly available for reproducibility.</p>
+
+        <h2>Key Topics</h2>
+        <div class="article-tags">
+            <span class="tag">GRPO (Generalized Reinforcement Policy Optimization)</span>
+            <span class="tag">Qwen2.5-Math-1.5B</span>
+            <span class="tag">Verifiable Math Rewards</span>
+            <span class="tag">Ablation Studies</span>
+            <span class="tag">vLLM</span>
+        </div>
+
+        <h2>Details</h2>
+        <h1>Aayush Garg implemented GRPO (Generalized Reinforcement Policy Optimization) tra</h1>
+<h2>Source Information</h2>
+<ul>
+<li><strong>URL</strong>: https://www.linkedin.com/posts/aayush-garg-8b26a734_grpo-building-intuition-through-ablation-activity-7432696251177156609-VRz-?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</li>
+<li><strong>URL Hash</strong>: <code>a16233f13a053eac</code></li>
+<li><strong>Date Shared</strong>: 2026-02-27 at 17:39:00</li>
+<li><strong>Content Type</strong>: LinkedIn</li>
+<li><strong>Domain</strong>: www.linkedin.com</li>
+<li><strong>Shared By</strong>: Anurag Mishra</li>
+</ul>
+<h2>Summary</h2>
+<p>Aayush Garg implemented GRPO (Generalized Reinforcement Policy Optimization) training from scratch, focusing on training the Qwen2.5-Math-1.5B model using verifiable math rewards and achieving a significant accuracy improvement (~75% reward accuracy versus ~3% for the base model) with pure RL, without supervised fine-tuning. Extensive ablation studies were conducted—over 20 experiments—exploring learning rates, baselines, normalization types, and training paradigms (on-policy vs. off-policy), providing valuable intuition about GRPO's design choices and metric interpretation. Practical optimizations enabled efficient training and evaluation on a single RTX 4090 GPU, and scalable parallel experimentation on Modal, with all code, configs, checkpoints, and logs made publicly available for reproducibility.</p>
+<h2>Key Topics</h2>
+<p>GRPO (Generalized Reinforcement Policy Optimization), Qwen2.5-Math-1.5B, Verifiable Math Rewards, Ablation Studies, vLLM</p>
+<h2>Category</h2>
+<p>Series Introductions &amp; Overviews</p>
+<h2>Metadata</h2>
+<ul>
+<li><strong>Status</strong>: Success</li>
+<li><strong>Processing Date</strong>: 2026-06-09 17:27:30</li>
+<li><strong>Processed Successfully</strong>: Yes</li>
+</ul>
+<h2>Original Message Context</h2>
+<blockquote>
+<p>@⁨Meta AI⁩ -https://www.linkedin.com/posts/aayush-garg-8b26a734_grpo-building-intuition-through-ablation-activity-7432696251177156609-VRz-?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORud</p>
+</blockquote>
+<hr />
+<p><em>Auto-generated by Knowledge Bank - Do not edit manually</em></p>
+
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Knowledge Base. Built with Python & Azure OpenAI.</p>
+        <p>Personal knowledge base for GenAI, LLMs, AI Agents, and ML Infrastructure</p>
+    </footer>
+
+</body>
+</html>

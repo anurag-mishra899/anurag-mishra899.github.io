@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TurboQuant is a reference Python implementation of the TurboQuant algorithm for KV cache compression - AI Knowledge Base</title>
+    <meta name="description" content="TurboQuant is a reference Python implementation of the TurboQuant algorithm for KV cache compression in large language models (LLMs), with engineering insights extending beyond the original ICLR 2026 paper. Key findings include: (1) real-world LLMs exhibit large disparities between Key and Value vector norms, making uniform quantization inefficient—optimal bit allocation should consider K/V norm ratios; (2) contrary to the paper, using MSE-based quantization for both Keys and Values yields better perplexity than the proposed unbiased inner product method for Keys; (3) outlier-aware mixed precision quantization (storing high-norm channels at higher bit-widths) achieves near-optimal compression with minimal performance loss; and (4) the implementation achieves up to 89% memory reduction in KV cache storage with negligible impact on model perplexity. These insights guide practical deployment of KV cache quantization in real LLM systems.">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="../index.html" class="logo">AI Knowledge Base</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="https://github.com/anurag-mishra899" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<div class="breadcrumb">
+    <a href="../">Home</a>
+    <span>›</span>
+    <a href="../llm-theory-computation.html">LLM Theory &amp; Computation</a>
+    <span>›</span>
+    <span>TurboQuant is a reference Python implementation of the TurboQuant algorithm for KV cache compression</span>
+</div>
+
+<article>
+    <div class="article-header">
+        <h1>TurboQuant is a reference Python implementation of the TurboQuant algorithm for KV cache compression</h1>
+        <div class="meta">
+            <span class="article-type">GitHub</span>
+            <span>📅 2026-05-27</span>
+            <span>👤 Shared by Anurag Mishra</span>
+            <span>🏷️ LLM Theory &amp; Computation</span>
+        </div>
+    </div>
+
+
+    <div class="source-card">
+        <strong>📎 Original Source:</strong><br>
+        <a href="https://github.com/scos-lab/turboquant" target="_blank" rel="noopener noreferrer" class="source-url">https://github.com/scos-lab/turboquant</a>
+    </div>
+
+    <div class="article-content">
+        <h2>Summary</h2>
+        <p>TurboQuant is a reference Python implementation of the TurboQuant algorithm for KV cache compression in large language models (LLMs), with engineering insights extending beyond the original ICLR 2026 paper. Key findings include: (1) real-world LLMs exhibit large disparities between Key and Value vector norms, making uniform quantization inefficient—optimal bit allocation should consider K/V norm ratios; (2) contrary to the paper, using MSE-based quantization for both Keys and Values yields better perplexity than the proposed unbiased inner product method for Keys; (3) outlier-aware mixed precision quantization (storing high-norm channels at higher bit-widths) achieves near-optimal compression with minimal performance loss; and (4) the implementation achieves up to 89% memory reduction in KV cache storage with negligible impact on model perplexity. These insights guide practical deployment of KV cache quantization in real LLM systems.</p>
+
+        <h2>Key Topics</h2>
+        <div class="article-tags">
+            <span class="tag">TurboQuant</span>
+            <span class="tag">KV cache compression</span>
+            <span class="tag">Quantization</span>
+            <span class="tag">Mixed precision quantization</span>
+            <span class="tag">Large Language Models (LLMs)</span>
+        </div>
+
+        <h2>Details</h2>
+        <h1>TurboQuant is a reference Python implementation of the TurboQuant algorithm for</h1>
+<h2>Source Information</h2>
+<ul>
+<li><strong>URL</strong>: https://github.com/scos-lab/turboquant</li>
+<li><strong>URL Hash</strong>: <code>1cc1247f00a2c36e</code></li>
+<li><strong>Date Shared</strong>: 2026-05-27 at 11:21:16</li>
+<li><strong>Content Type</strong>: GitHub</li>
+<li><strong>Domain</strong>: github.com</li>
+<li><strong>Shared By</strong>: Anurag Mishra</li>
+</ul>
+<h2>Summary</h2>
+<p>TurboQuant is a reference Python implementation of the TurboQuant algorithm for KV cache compression in large language models (LLMs), with engineering insights extending beyond the original ICLR 2026 paper. Key findings include: (1) real-world LLMs exhibit large disparities between Key and Value vector norms, making uniform quantization inefficient—optimal bit allocation should consider K/V norm ratios; (2) contrary to the paper, using MSE-based quantization for both Keys and Values yields better perplexity than the proposed unbiased inner product method for Keys; (3) outlier-aware mixed precision quantization (storing high-norm channels at higher bit-widths) achieves near-optimal compression with minimal performance loss; and (4) the implementation achieves up to 89% memory reduction in KV cache storage with negligible impact on model perplexity. These insights guide practical deployment of KV cache quantization in real LLM systems.</p>
+<h2>Key Topics</h2>
+<p>TurboQuant, KV cache compression, Quantization, Mixed precision quantization, Large Language Models (LLMs)</p>
+<h2>Category</h2>
+<p>LLM Theory &amp; Computation</p>
+<h2>Metadata</h2>
+<ul>
+<li><strong>Status</strong>: Success</li>
+<li><strong>Processing Date</strong>: 2026-06-09 17:31:20</li>
+<li><strong>Processed Successfully</strong>: Yes</li>
+</ul>
+<h2>Original Message Context</h2>
+<blockquote>
+<p>https://github.com/scos-lab/turboquant</p>
+</blockquote>
+<hr />
+<p><em>Auto-generated by Knowledge Bank - Do not edit manually</em></p>
+
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Knowledge Base. Built with Python & Azure OpenAI.</p>
+        <p>Personal knowledge base for GenAI, LLMs, AI Agents, and ML Infrastructure</p>
+    </footer>
+
+</body>
+</html>

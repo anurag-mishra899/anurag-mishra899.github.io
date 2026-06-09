@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This blog post details the technical process of provisioning and orchestrating a 160-GPU distributed - AI Knowledge Base</title>
+    <meta name="description" content="This blog post details the technical process of provisioning and orchestrating a 160-GPU distributed training cluster on AWS using 20 p5.48xlarge nodes, each equipped with 8 NVIDIA H100 GPUs and high-bandwidth EFA networking. The main challenges addressed include configuring low-level networking (EFA, NCCL, and environment variables), handling asynchronous node boot times with a custom TCP probe barrier, and ensuring correct setup to avoid silent hangs that waste GPU resources. Key insights include the critical distinction between intra-node (NVSwitch) and inter-node (EFA) communication, the manual configuration required beyond AWS Batch&#39;s automation, and practical debugging strategies for common cluster bring-up failures—knowledge essential for ML infrastructure engineers managing large-scale distributed training.">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="../index.html" class="logo">AI Knowledge Base</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="https://github.com/anurag-mishra899" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<div class="breadcrumb">
+    <a href="../">Home</a>
+    <span>›</span>
+    <a href="../communication-skills.html">Communication Skills</a>
+    <span>›</span>
+    <span>This blog post details the technical process of provisioning and orchestrating a 160-GPU distributed</span>
+</div>
+
+<article>
+    <div class="article-header">
+        <h1>This blog post details the technical process of provisioning and orchestrating a 160-GPU distributed</h1>
+        <div class="meta">
+            <span class="article-type">Blog</span>
+            <span>📅 2026-03-12</span>
+            <span>👤 Shared by Anurag Mishra</span>
+            <span>🏷️ Communication Skills</span>
+        </div>
+    </div>
+
+
+    <div class="source-card">
+        <strong>📎 Original Source:</strong><br>
+        <a href="https://krish-mahajan.github.io/blog/gpu-cluster-aws-batch/" target="_blank" rel="noopener noreferrer" class="source-url">https://krish-mahajan.github.io/blog/gpu-cluster-aws-batch/</a>
+    </div>
+
+    <div class="article-content">
+        <h2>Summary</h2>
+        <p>This blog post details the technical process of provisioning and orchestrating a 160-GPU distributed training cluster on AWS using 20 p5.48xlarge nodes, each equipped with 8 NVIDIA H100 GPUs and high-bandwidth EFA networking. The main challenges addressed include configuring low-level networking (EFA, NCCL, and environment variables), handling asynchronous node boot times with a custom TCP probe barrier, and ensuring correct setup to avoid silent hangs that waste GPU resources. Key insights include the critical distinction between intra-node (NVSwitch) and inter-node (EFA) communication, the manual configuration required beyond AWS Batch's automation, and practical debugging strategies for common cluster bring-up failures—knowledge essential for ML infrastructure engineers managing large-scale distributed training.</p>
+
+        <h2>Key Topics</h2>
+        <div class="article-tags">
+            <span class="tag">AWS p5.48xlarge</span>
+            <span class="tag">NVIDIA H100 GPUs</span>
+            <span class="tag">EFA (Elastic Fabric Adapter)</span>
+            <span class="tag">NCCL</span>
+            <span class="tag">Distributed Training Cluster Orchestration</span>
+        </div>
+
+        <h2>Details</h2>
+        <h1>This blog post details the technical process of provisioning and orchestrating a</h1>
+<h2>Source Information</h2>
+<ul>
+<li><strong>URL</strong>: https://krish-mahajan.github.io/blog/gpu-cluster-aws-batch/</li>
+<li><strong>URL Hash</strong>: <code>879e2c6add40aa3c</code></li>
+<li><strong>Date Shared</strong>: 2026-03-12 at 18:37:56</li>
+<li><strong>Content Type</strong>: Blog</li>
+<li><strong>Domain</strong>: krish-mahajan.github.io</li>
+<li><strong>Shared By</strong>: Anurag Mishra</li>
+</ul>
+<h2>Summary</h2>
+<p>This blog post details the technical process of provisioning and orchestrating a 160-GPU distributed training cluster on AWS using 20 p5.48xlarge nodes, each equipped with 8 NVIDIA H100 GPUs and high-bandwidth EFA networking. The main challenges addressed include configuring low-level networking (EFA, NCCL, and environment variables), handling asynchronous node boot times with a custom TCP probe barrier, and ensuring correct setup to avoid silent hangs that waste GPU resources. Key insights include the critical distinction between intra-node (NVSwitch) and inter-node (EFA) communication, the manual configuration required beyond AWS Batch's automation, and practical debugging strategies for common cluster bring-up failures—knowledge essential for ML infrastructure engineers managing large-scale distributed training.</p>
+<h2>Key Topics</h2>
+<p>AWS p5.48xlarge, NVIDIA H100 GPUs, EFA (Elastic Fabric Adapter), NCCL, Distributed Training Cluster Orchestration</p>
+<h2>Category</h2>
+<p>Communication Skills</p>
+<h2>Metadata</h2>
+<ul>
+<li><strong>Status</strong>: Success</li>
+<li><strong>Processing Date</strong>: 2026-06-09 17:28:18</li>
+<li><strong>Processed Successfully</strong>: Yes</li>
+</ul>
+<h2>Original Message Context</h2>
+<blockquote>
+<p>https://krish-mahajan.github.io/blog/gpu-cluster-aws-batch/</p>
+</blockquote>
+<hr />
+<p><em>Auto-generated by Knowledge Bank - Do not edit manually</em></p>
+
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Knowledge Base. Built with Python & Azure OpenAI.</p>
+        <p>Personal knowledge base for GenAI, LLMs, AI Agents, and ML Infrastructure</p>
+    </footer>
+
+</body>
+</html>

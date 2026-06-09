@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The post explains that high CPU utilization during vLLM serving, even when GPU usage appears low, is - AI Knowledge Base</title>
+    <meta name="description" content="The post explains that high CPU utilization during vLLM serving, even when GPU usage appears low, is due to the architectural design of LLM inference engines. Specifically, the &#34;Prefill&#34; phase is GPU compute-heavy, but the &#34;Decode&#34; phase is often limited by memory bandwidth rather than GPU cores, and the CPU handles orchestration tasks such as attention management, tokenization, and sampling. Additionally, Python async frameworks (e.g., FastAPI/Uvicorn) introduce overhead from JSON parsing and networking, especially under high concurrency, highlighting the need to understand these system-level behaviors for effective infrastructure sizing and throughput optimization in LLM deployments.">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="../index.html" class="logo">AI Knowledge Base</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="https://github.com/anurag-mishra899" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<div class="breadcrumb">
+    <a href="../">Home</a>
+    <span>›</span>
+    <a href="../llm-theory-computation.html">LLM Theory &amp; Computation</a>
+    <span>›</span>
+    <span>The post explains that high CPU utilization during vLLM serving, even when GPU usage appears low, is</span>
+</div>
+
+<article>
+    <div class="article-header">
+        <h1>The post explains that high CPU utilization during vLLM serving, even when GPU usage appears low, is</h1>
+        <div class="meta">
+            <span class="article-type">LinkedIn</span>
+            <span>📅 2026-02-28</span>
+            <span>👤 Shared by Anurag Mishra</span>
+            <span>🏷️ LLM Theory &amp; Computation</span>
+        </div>
+    </div>
+
+
+    <div class="source-card">
+        <strong>📎 Original Source:</strong><br>
+        <a href="https://www.linkedin.com/posts/shreeraj-bhat-62703268_vllm-llmops-generativeai-share-7431224643954331649-w1pm?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs" target="_blank" rel="noopener noreferrer" class="source-url">https://www.linkedin.com/posts/shreeraj-bhat-62703268_vllm-llmops-generativeai-share-7431224643954331649-w1pm?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</a>
+    </div>
+
+    <div class="article-content">
+        <h2>Summary</h2>
+        <p>The post explains that high CPU utilization during vLLM serving, even when GPU usage appears low, is due to the architectural design of LLM inference engines. Specifically, the "Prefill" phase is GPU compute-heavy, but the "Decode" phase is often limited by memory bandwidth rather than GPU cores, and the CPU handles orchestration tasks such as attention management, tokenization, and sampling. Additionally, Python async frameworks (e.g., FastAPI/Uvicorn) introduce overhead from JSON parsing and networking, especially under high concurrency, highlighting the need to understand these system-level behaviors for effective infrastructure sizing and throughput optimization in LLM deployments.</p>
+
+        <h2>Key Topics</h2>
+        <div class="article-tags">
+            <span class="tag">vLLM</span>
+            <span class="tag">LLM Inference Engines</span>
+            <span class="tag">Prefill and Decode Phases</span>
+            <span class="tag">Python Async Frameworks (FastAPI/Uvicorn)</span>
+            <span class="tag">Tokenization and Sampling</span>
+        </div>
+
+        <h2>Details</h2>
+        <h1>The post explains that high CPU utilization during vLLM serving, even when GPU u</h1>
+<h2>Source Information</h2>
+<ul>
+<li><strong>URL</strong>: https://www.linkedin.com/posts/shreeraj-bhat-62703268_vllm-llmops-generativeai-share-7431224643954331649-w1pm?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</li>
+<li><strong>URL Hash</strong>: <code>b92e980f43f749ba</code></li>
+<li><strong>Date Shared</strong>: 2026-02-28 at 08:35:37</li>
+<li><strong>Content Type</strong>: LinkedIn</li>
+<li><strong>Domain</strong>: www.linkedin.com</li>
+<li><strong>Shared By</strong>: Anurag Mishra</li>
+</ul>
+<h2>Summary</h2>
+<p>The post explains that high CPU utilization during vLLM serving, even when GPU usage appears low, is due to the architectural design of LLM inference engines. Specifically, the "Prefill" phase is GPU compute-heavy, but the "Decode" phase is often limited by memory bandwidth rather than GPU cores, and the CPU handles orchestration tasks such as attention management, tokenization, and sampling. Additionally, Python async frameworks (e.g., FastAPI/Uvicorn) introduce overhead from JSON parsing and networking, especially under high concurrency, highlighting the need to understand these system-level behaviors for effective infrastructure sizing and throughput optimization in LLM deployments.</p>
+<h2>Key Topics</h2>
+<p>vLLM, LLM Inference Engines, Prefill and Decode Phases, Python Async Frameworks (FastAPI/Uvicorn), Tokenization and Sampling</p>
+<h2>Category</h2>
+<p>LLM Theory &amp; Computation</p>
+<h2>Metadata</h2>
+<ul>
+<li><strong>Status</strong>: Success</li>
+<li><strong>Processing Date</strong>: 2026-06-09 17:27:36</li>
+<li><strong>Processed Successfully</strong>: Yes</li>
+</ul>
+<h2>Original Message Context</h2>
+<blockquote>
+<p>https://www.linkedin.com/posts/shreeraj-bhat-62703268_vllm-llmops-generativeai-share-7431224643954331649-w1pm?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</p>
+</blockquote>
+<hr />
+<p><em>Auto-generated by Knowledge Bank - Do not edit manually</em></p>
+
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Knowledge Base. Built with Python & Azure OpenAI.</p>
+        <p>Personal knowledge base for GenAI, LLMs, AI Agents, and ML Infrastructure</p>
+    </footer>
+
+</body>
+</html>

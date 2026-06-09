@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The post discusses two key techniques for improving large language model (LLM) serving efficiency: c - AI Knowledge Base</title>
+    <meta name="description" content="The post discusses two key techniques for improving large language model (LLM) serving efficiency: chunked prefill and prefix caching. Chunked prefill addresses the prefill-decode interference problem—where long prompts stall other users—by splitting large prompts into smaller chunks and interleaving their processing with ongoing decode steps for other users, thus maintaining low latency for all. Prefix caching further optimizes performance by storing key-value (KV) caches for common prompt prefixes, allowing repeated requests with shared prefixes to skip redundant computation and significantly reduce time-to-first-token; together, these methods can make LLM inference 3-5x more responsive in production environments.">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="../index.html" class="logo">AI Knowledge Base</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="https://github.com/anurag-mishra899" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<div class="breadcrumb">
+    <a href="../">Home</a>
+    <span>›</span>
+    <a href="../llm-theory-computation.html">LLM Theory &amp; Computation</a>
+    <span>›</span>
+    <span>The post discusses two key techniques for improving large language model (LLM) serving efficiency: c</span>
+</div>
+
+<article>
+    <div class="article-header">
+        <h1>The post discusses two key techniques for improving large language model (LLM) serving efficiency: c</h1>
+        <div class="meta">
+            <span class="article-type">LinkedIn</span>
+            <span>📅 2026-04-24</span>
+            <span>👤 Shared by Anurag Mishra</span>
+            <span>🏷️ LLM Theory &amp; Computation</span>
+        </div>
+    </div>
+
+
+    <div class="source-card">
+        <strong>📎 Original Source:</strong><br>
+        <a href="https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_a-user-sends-a-10000-token-prompt-while-share-7447945640481046528-d_ej?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs" target="_blank" rel="noopener noreferrer" class="source-url">https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_a-user-sends-a-10000-token-prompt-while-share-7447945640481046528-d_ej?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</a>
+    </div>
+
+    <div class="article-content">
+        <h2>Summary</h2>
+        <p>The post discusses two key techniques for improving large language model (LLM) serving efficiency: chunked prefill and prefix caching. Chunked prefill addresses the prefill-decode interference problem—where long prompts stall other users—by splitting large prompts into smaller chunks and interleaving their processing with ongoing decode steps for other users, thus maintaining low latency for all. Prefix caching further optimizes performance by storing key-value (KV) caches for common prompt prefixes, allowing repeated requests with shared prefixes to skip redundant computation and significantly reduce time-to-first-token; together, these methods can make LLM inference 3-5x more responsive in production environments.</p>
+
+        <h2>Key Topics</h2>
+        <div class="article-tags">
+            <span class="tag">Chunked Prefill</span>
+            <span class="tag">Prefix Caching</span>
+            <span class="tag">Prefill-Decode Interference</span>
+            <span class="tag">KV Cache</span>
+            <span class="tag">LLM Inference</span>
+        </div>
+
+        <h2>Details</h2>
+        <h1>The post discusses two key techniques for improving large language model (LLM) s</h1>
+<h2>Source Information</h2>
+<ul>
+<li><strong>URL</strong>: https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_a-user-sends-a-10000-token-prompt-while-share-7447945640481046528-d_ej?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</li>
+<li><strong>URL Hash</strong>: <code>8a530d1392b72c61</code></li>
+<li><strong>Date Shared</strong>: 2026-04-24 at 11:05:04</li>
+<li><strong>Content Type</strong>: LinkedIn</li>
+<li><strong>Domain</strong>: www.linkedin.com</li>
+<li><strong>Shared By</strong>: Anurag Mishra</li>
+</ul>
+<h2>Summary</h2>
+<p>The post discusses two key techniques for improving large language model (LLM) serving efficiency: chunked prefill and prefix caching. Chunked prefill addresses the prefill-decode interference problem—where long prompts stall other users—by splitting large prompts into smaller chunks and interleaving their processing with ongoing decode steps for other users, thus maintaining low latency for all. Prefix caching further optimizes performance by storing key-value (KV) caches for common prompt prefixes, allowing repeated requests with shared prefixes to skip redundant computation and significantly reduce time-to-first-token; together, these methods can make LLM inference 3-5x more responsive in production environments.</p>
+<h2>Key Topics</h2>
+<p>Chunked Prefill, Prefix Caching, Prefill-Decode Interference, KV Cache, LLM Inference</p>
+<h2>Category</h2>
+<p>LLM Theory &amp; Computation</p>
+<h2>Metadata</h2>
+<ul>
+<li><strong>Status</strong>: Success</li>
+<li><strong>Processing Date</strong>: 2026-06-09 17:30:21</li>
+<li><strong>Processed Successfully</strong>: Yes</li>
+</ul>
+<h2>Original Message Context</h2>
+<blockquote>
+<p>https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_a-user-sends-a-10000-token-prompt-while-share-7447945640481046528-d_ej?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY</p>
+</blockquote>
+<hr />
+<p><em>Auto-generated by Knowledge Bank - Do not edit manually</em></p>
+
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Knowledge Base. Built with Python & Azure OpenAI.</p>
+        <p>Personal knowledge base for GenAI, LLMs, AI Agents, and ML Infrastructure</p>
+    </footer>
+
+</body>
+</html>

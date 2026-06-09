@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely  - AI Knowledge Base</title>
+    <meta name="description" content="Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely on Apple’s Neural Engine (ANE), achieving 171 tokens/second with the GPU idle. The key technical insight is that ANE’s convolution accelerators can perform transformer matrix–vector multiplications by reshaping hidden states into 1×1 “images” and replacing Linear layers with 1×1 Conv2d layers, yielding mathematically equivalent operations. Performance optimizations—such as eliminating per-token memory allocations, fusing KV scatter operations, pre-allocating buffers, and using CoreML’s MLState API to keep the KV cache on-device—resulted in a 19× speedup, demonstrating that efficient LLM inference is feasible on consumer Apple hardware using Python, coremltools, and Swift.">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="../index.html" class="logo">AI Knowledge Base</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="https://github.com/anurag-mishra899" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<div class="breadcrumb">
+    <a href="../">Home</a>
+    <span>›</span>
+    <a href="../document-parsing-ocr.html">Document Parsing &amp; OCR</a>
+    <span>›</span>
+    <span>Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely </span>
+</div>
+
+<article>
+    <div class="article-header">
+        <h1>Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely </h1>
+        <div class="meta">
+            <span class="article-type">LinkedIn</span>
+            <span>📅 2026-04-18</span>
+            <span>👤 Shared by Anurag Mishra</span>
+            <span>🏷️ Document Parsing &amp; OCR</span>
+        </div>
+    </div>
+
+
+    <div class="source-card">
+        <strong>📎 Original Source:</strong><br>
+        <a href="https://www.linkedin.com/posts/alvarovidela_machinelearning-llm-applesilicon-share-7450956202118803458-Wb76?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs" target="_blank" rel="noopener noreferrer" class="source-url">https://www.linkedin.com/posts/alvarovidela_machinelearning-llm-applesilicon-share-7450956202118803458-Wb76?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</a>
+    </div>
+
+    <div class="article-content">
+        <h2>Summary</h2>
+        <p>Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely on Apple’s Neural Engine (ANE), achieving 171 tokens/second with the GPU idle. The key technical insight is that ANE’s convolution accelerators can perform transformer matrix–vector multiplications by reshaping hidden states into 1×1 “images” and replacing Linear layers with 1×1 Conv2d layers, yielding mathematically equivalent operations. Performance optimizations—such as eliminating per-token memory allocations, fusing KV scatter operations, pre-allocating buffers, and using CoreML’s MLState API to keep the KV cache on-device—resulted in a 19× speedup, demonstrating that efficient LLM inference is feasible on consumer Apple hardware using Python, coremltools, and Swift.</p>
+
+        <h2>Key Topics</h2>
+        <div class="article-tags">
+            <span class="tag">Apple Neural Engine</span>
+            <span class="tag">Qwen 2.5-0.5B</span>
+            <span class="tag">Conv2d Linear Layer Replacement</span>
+            <span class="tag">CoreML MLState API</span>
+            <span class="tag">Int8 Quantization</span>
+        </div>
+
+        <h2>Details</h2>
+        <h1>Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-</h1>
+<h2>Source Information</h2>
+<ul>
+<li><strong>URL</strong>: https://www.linkedin.com/posts/alvarovidela_machinelearning-llm-applesilicon-share-7450956202118803458-Wb76?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</li>
+<li><strong>URL Hash</strong>: <code>471da8744c4708ae</code></li>
+<li><strong>Date Shared</strong>: 2026-04-18 at 20:35:47</li>
+<li><strong>Content Type</strong>: LinkedIn</li>
+<li><strong>Domain</strong>: www.linkedin.com</li>
+<li><strong>Shared By</strong>: Anurag Mishra</li>
+</ul>
+<h2>Summary</h2>
+<p>Alvaro Videla describes building an LLM inference engine that runs the Qwen 2.5-0.5B model entirely on Apple’s Neural Engine (ANE), achieving 171 tokens/second with the GPU idle. The key technical insight is that ANE’s convolution accelerators can perform transformer matrix–vector multiplications by reshaping hidden states into 1×1 “images” and replacing Linear layers with 1×1 Conv2d layers, yielding mathematically equivalent operations. Performance optimizations—such as eliminating per-token memory allocations, fusing KV scatter operations, pre-allocating buffers, and using CoreML’s MLState API to keep the KV cache on-device—resulted in a 19× speedup, demonstrating that efficient LLM inference is feasible on consumer Apple hardware using Python, coremltools, and Swift.</p>
+<h2>Key Topics</h2>
+<p>Apple Neural Engine, Qwen 2.5-0.5B, Conv2d Linear Layer Replacement, CoreML MLState API, Int8 Quantization</p>
+<h2>Category</h2>
+<p>Document Parsing &amp; OCR</p>
+<h2>Metadata</h2>
+<ul>
+<li><strong>Status</strong>: Success</li>
+<li><strong>Processing Date</strong>: 2026-06-09 17:30:12</li>
+<li><strong>Processed Successfully</strong>: Yes</li>
+</ul>
+<h2>Original Message Context</h2>
+<blockquote>
+<p>https://www.linkedin.com/posts/alvarovidela_machinelearning-llm-applesilicon-share-7450956202118803458-Wb76?utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAABjhTGgBfcORudLuR1yY-QnmR8xfIw2dgSs</p>
+</blockquote>
+<hr />
+<p><em>Auto-generated by Knowledge Bank - Do not edit manually</em></p>
+
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Knowledge Base. Built with Python & Azure OpenAI.</p>
+        <p>Personal knowledge base for GenAI, LLMs, AI Agents, and ML Infrastructure</p>
+    </footer>
+
+</body>
+</html>
