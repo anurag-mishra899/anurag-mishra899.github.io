@@ -32,7 +32,7 @@ export const site: SiteConfig = {
   // Replace YOUR_FILE_ID with your Google Drive file id. In Drive: Share →
   // "Anyone with the link" → Viewer, then copy the link. Opens in a new tab.
   resume: {
-    url: 'https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing',
+    url: 'https://drive.google.com/file/d/1_NNd-hs5n_lJmBcLBK_uTPJM1hfpaLP2/view?usp=sharing',
     label: 'Résumé',
   },
 
